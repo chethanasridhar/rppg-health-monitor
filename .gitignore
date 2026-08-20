@@ -1,0 +1,26 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & API keys
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+config.json
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# Large model files / weights (if you don't want heavy files on GitHub)
+models/*.onnx
+models/*.pt
+models/*.h5
