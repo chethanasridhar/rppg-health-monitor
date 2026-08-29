@@ -1,6 +1,8 @@
-# rPPG Non-Contact Health Monitor
+   # rPPG Non-Contact Health Monitor
+   
+Real-time non-contact rPPG vitals monitor using MediaPipe Face Mesh, POS pulse extraction, and Welch PSD spectral analysis.
 
-A modular, real-time Remote Photoplethysmography (rPPG) vital signs monitoring system using camera ISP locking, MediaPipe Face Mesh tracking with YCrCb skin-pixel segmentation, uniform-time resampling, pre-filter linear detrending, POS pulse extraction, Welch Power Spectral Density filtering, physiological HRV bounds, and an anti-fabrication gated 20-second steady diagnostic assessment.
+Abstract: This project presents a modular, real-time Remote Photoplethysmography (rPPG) framework for non-invasive physiological monitoring. The pipeline integrates MediaPipe Face Mesh tracking with YCrCb skin-pixel segmentation, POS algorithm pulse extraction, and Welch Power Spectral Density filtering. Reliability is enforced through uniform-time resampling, physiological HRV bounds, and a 20-second steady-state diagnostic gating mechanism to reject motion artifacts and signal fabrication.
 
 ---
 
