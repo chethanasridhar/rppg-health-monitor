@@ -6,7 +6,7 @@ Abstract: This project presents a modular, real-time Remote Photoplethysmography
 
 --- 
 
-## Project Structure
+## Project Structure 
 
 ```
 rppg-health-monitor/
