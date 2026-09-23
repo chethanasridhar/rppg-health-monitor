@@ -8,7 +8,7 @@ Abstract: This project presents a modular, real-time Remote Photoplethysmography
 
 ## Project Structure 
 
-```
+``` 
 rppg-health-monitor/
 ├── requirements.txt            # Project dependencies (opencv, mediapipe, scipy, matplotlib)
 ├── venv/                       # Python virtual environment
